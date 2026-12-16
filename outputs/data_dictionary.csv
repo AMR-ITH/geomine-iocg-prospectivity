@@ -1,0 +1,18 @@
+feature,component,source_layers,transformation,units,cover_robust
+src_evaporite,source,S1b_norm_int,mean of layer value in 5 km cell / 1000,"fraction of cell meeting the criterion, 0-1",False
+src_granite,source,S2_norm_int,mean of layer value in 5 km cell / 1000,"fraction of cell meeting the criterion, 0-1",False
+src_mafic,source,"S3a_norm_int, S3b_norm_int","GA-weighted sum of per-layer cell means / largest weight, capped at 1","fraction of cell meeting the criterion, 0-1",False
+src_fe_sediment,source,S4_norm_int,mean of layer value in 5 km cell / 1000,"fraction of cell meeting the criterion, 0-1",False
+src_naca_alteration,source,S5_norm_int,mean of layer value in 5 km cell / 1000,"fraction of cell meeting the criterion, 0-1",False
+src_mantle_conductor,source,S6_norm_int,mean of layer value in 5 km cell / 1000,normalised score 0-1,True
+eng_felsic_heat,energy,"D1a_norm_int, D1b_norm_int, D1c_norm_int","GA-weighted sum of per-layer cell means / largest weight, capped at 1","fraction of cell meeting the criterion, 0-1",False
+eng_mafic_heat,energy,"D2a_norm_int, D2b_norm_int, D2c_norm_int, D2d_norm_int","GA-weighted sum of per-layer cell means / largest weight, capped at 1","fraction of cell meeting the criterion, 0-1",False
+eng_deep_underplate,energy,D3_norm_int,mean of layer value in 5 km cell / 1000,normalised score 0-1,True
+path_faults,pathway,P1_norm_int,mean of layer value in 5 km cell / 1000,"fraction of cell meeting the criterion, 0-1",False
+path_crustal_boundary,pathway,"P2a_norm_int, P2b_norm_int","GA-weighted sum of per-layer cell means / largest weight, capped at 1","fraction of cell meeting the criterion, 0-1",True
+path_litho_boundary,pathway,P3_norm_int,mean of layer value in 5 km cell / 1000,normalised score 0-1,True
+path_crustal_conductor,pathway,P4_norm_int,mean of layer value in 5 km cell / 1000,normalised score 0-1,True
+trap_magnetite,trap,"T1b1_norm_int, T1b2_norm_int, T1b3_norm_int, T1b4_norm_int","GA-weighted sum of per-layer cell means / largest weight, capped at 1","fraction of cell meeting the criterion, 0-1",True
+trap_hematite,trap,"T1c1_norm_int, T1c2_norm_int, T1c3_norm_int, T1c4_norm_int","GA-weighted sum of per-layer cell means / largest weight, capped at 1","fraction of cell meeting the criterion, 0-1",True
+trap_redox_gradient,trap,T2_norm_int,mean of layer value in 5 km cell / 1000,"fraction of cell meeting the criterion, 0-1",True
+trap_potassic,trap,T3_norm_int,mean of layer value in 5 km cell / 1000,"fraction of cell meeting the criterion, 0-1",False
