@@ -1,0 +1,11 @@
+target,cell_id,longitude,latitude,score_percentile,nearest_deposit_km,top_drivers,reason,coverage_caveat
+T1,15172,133.9812,-19.3413,1.0,11.9,trap (+1.03); source (+0.63); energy (+0.56),"Strong trap (magnetite/hematite or redox trap) and source (granite, mafic or mantle-conductor source rocks)",consistent data coverage
+T2,17730,134.3274,-19.9658,0.9999,28.4,trap (+0.78); source (+0.75); energy (+0.61),"Strong trap (magnetite/hematite or redox trap) and source (granite, mafic or mantle-conductor source rocks)",consistent data coverage
+T3,17176,133.9414,-19.8369,0.9998,26.0,trap (+0.89); source (+0.61); energy (+0.57),"Strong trap (magnetite/hematite or redox trap) and source (granite, mafic or mantle-conductor source rocks)",consistent data coverage
+T4,17559,134.8541,-19.9108,0.9996,61.4,trap (+0.96); source (+0.64); energy (+0.44),"Strong trap (magnetite/hematite or redox trap) and source (granite, mafic or mantle-conductor source rocks)",driven partly by coarse regional-scale layers
+T5,21196,135.2621,-20.8004,0.9995,157.7,trap (+0.92); energy (+0.63); source (+0.60),Strong trap (magnetite/hematite or redox trap) and energy (magmatic or deep-underplating heat),consistent data coverage
+T6,21732,134.9273,-20.9426,0.9986,152.1,trap (+0.88); energy (+0.62); source (+0.60),Strong trap (magnetite/hematite or redox trap) and energy (magmatic or deep-underplating heat),consistent data coverage
+T7,20287,135.1596,-20.5783,0.9985,132.2,trap (+0.88); energy (+0.63); source (+0.59),Strong trap (magnetite/hematite or redox trap) and energy (magmatic or deep-underplating heat),consistent data coverage
+T8,15165,133.647,-19.3457,0.9984,21.5,trap (+0.79); source (+0.55); energy (+0.53),"Strong trap (magnetite/hematite or redox trap) and source (granite, mafic or mantle-conductor source rocks)",driven partly by coarse regional-scale layers
+T9,15907,134.1753,-19.5184,0.9981,12.4,source (+0.66); trap (+0.61); energy (+0.59),"Strong source (granite, mafic or mantle-conductor source rocks) and trap (magnetite/hematite or redox trap)",no magnetite/hematite trap signal in the cell
+T10,19196,135.1043,-20.31,0.9979,107.6,trap (+0.90); energy (+0.59); source (+0.50),Strong trap (magnetite/hematite or redox trap) and energy (magmatic or deep-underplating heat),consistent data coverage

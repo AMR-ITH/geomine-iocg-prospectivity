@@ -1,0 +1,28 @@
+deposits,score_percentile,in_ga_boundary,pulling_score_down
+Kalman,0.322,False,energy (-0.22); pathway (-0.20); trap (-0.12)
+Mount Elliott (including Corbould and Corbould West),0.626,False,energy (-0.25); trap (-0.12)
+"Starra (including Starra 222, Starra 244, Starra 251, Starra 257 and Starra 276)",0.626,False,energy (-0.25); trap (-0.12)
+SWAN; Lady Ella,0.626,False,energy (-0.25); trap (-0.12)
+Eloise,0.636,False,energy (-0.21); trap (-0.12)
+"Roseby (including Belford, Blackard, Caroline, Charlie Brown, Great Southern, Ivy Ann, Lady Clayre, Legend, Little Eva, Longamundi, Scanlan and Turkey Creek)",0.82,False,energy (-0.19)
+Rocklands,0.838,False,energy (-0.21)
+Great Australia,0.857,False,energy (-0.21)
+E1,0.861,False,energy (-0.21)
+Monakoff,0.867,False,energy (-0.21)
+Ernest Henry,0.867,False,energy (-0.21)
+Rover 1,0.872,True,trap (-0.12)
+Explorer 142,0.905,False,
+Mauretania,0.986,True,
+White Devil,0.986,True,
+TC8,0.987,True,
+Chariot/Malbec West,0.988,True,
+Ivanhoe,0.992,True,
+Argo,0.994,True,
+Gecko; Goanna,0.995,True,
+Warrego,0.995,True,
+Orlando,0.995,True,
+Eldorado; Juno,0.996,True,
+Golden Forty,0.996,True,
+West Peko,0.996,True,
+Northern Star,0.998,True,
+Nobles Nob; Peko,0.998,True,

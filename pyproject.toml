@@ -4,20 +4,27 @@ version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
     "geopandas>=1.2.1",
+    "ipywidgets>=8.1.9",
     "jupyterlab>=4.7.0",
     "lightgbm>=4.7.0",
     "matplotlib>=3.11.2",
     "numpy>=2.4.6",
     "openpyxl>=3.1.5",
+    "optuna>=5.1.0",
     "pandas>=3.1.2",
     "pandas-stubs~=3.1.2",
     "pyarrow>=26.0.1",
     "pyogrio>=0.13.0",
     "pyproj>=3.7.2",
-    "pytest>=9.2.0",
     "rasterio>=1.4.4",
     "scikit-learn>=1.9.1",
     "scipy>=1.17.1",
+    "scipy-stubs~=1.17.1",
     "shap>=0.51.0",
     "shapely>=2.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
 ]

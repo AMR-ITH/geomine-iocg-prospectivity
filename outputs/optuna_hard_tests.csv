@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,capture_5pct,capture_10pct,capture_20pct,capture_10pct_ci_low,capture_10pct_ci_high
+"District transfer, fixed settings",0.442,0.001,0.0,0.037,0.148,0.0,0.15
+"District transfer, nested Optuna",0.593,0.004,0.333,0.481,0.519,0.0,0.75
+"25 km buffer, nested Optuna",0.738,0.011,0.556,0.556,0.63,0.174,0.848

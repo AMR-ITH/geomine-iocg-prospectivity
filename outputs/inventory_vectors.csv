@@ -1,1 +1,4 @@
-
+database,layer,kind,fields,geometry,resolution,n_features,crs,left,right,bottom,top
+IOCG_Input_Data.gdb,(vector layers),vector - not readable,pyogrio/OpenFileGDB (GDAL 3.12.4) failed: D:\geo_mine\geomine\data\raw\TISA_IOCG_Prospectivity\IOCG_Input_Data.gdb: Permission denied. Boundary taken from TISA_Investigation_Area.shp instead.,,,,,,,,
+IOCG_Prospectivity.gdb,(vector layers),vector - not readable,pyogrio/OpenFileGDB (GDAL 3.12.4) failed: D:\geo_mine\geomine\data\raw\TISA_IOCG_Prospectivity\IOCG_Prospectivity.gdb: Permission denied. Boundary taken from TISA_Investigation_Area.shp instead.,,,,,,,,
+TISA_Investigation_Area.shp,TISA_Investigation_Area,vector,"OBJECTID, Descriptio, Label, SHAPE_Leng, SHAPE_Le_1, SHAPE_Ar_1, Shape_Le_2, Shape_Area",Polygon,n/a (vector),1.0,EPSG:4283,133.50000000039972,140.99999999980017,-21.000000000199805,-14.999999999600256

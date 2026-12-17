@@ -1,0 +1,3 @@
+model,roc_auc,pr_auc,pr_auc_random,capture_5pct,capture_10pct,capture_20pct,capture_10pct_ci_low,capture_10pct_ci_high
+"In-sample (final model, seen cells)",0.996,0.14,0.001,1.0,1.0,1.0,1.0,1.0
+"Out-of-fold (spatial CV, unseen areas)",0.627,0.016,0.001,0.407,0.407,0.444,0.125,0.645

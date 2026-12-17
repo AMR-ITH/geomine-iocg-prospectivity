@@ -61,3 +61,7 @@ GRADED_LAYERS = {"S6", "D3", "P3", "P4"}      # not yes/no: graded or continuous
 # lables
 APPENDIX_A = RAW / "149917_01_1.xlsx"     # Appendix A, sheet "Australia"
 APPENDIX_C = RAW / "149917_03_0.xlsx"     # Appendix C, deposit classification
+
+
+
+

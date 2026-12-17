@@ -1,5 +1,11 @@
-# Data
+# Data (raw GA downloads are not redistributed; see README)
 /data/
+data/raw/
+*.zip
+*.gdb/
+
+# Assessment brief (not part of the submission)
+Ecomine_Assessment_*.pdf
 
 # Python
 __pycache__/
@@ -9,6 +15,9 @@ __pycache__/
 # Virtual environments
 .venv/
 venv/
+
+# Secrets
+.env
 
 # IDE
 .idea/

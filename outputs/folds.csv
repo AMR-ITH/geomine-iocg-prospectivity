@@ -1,0 +1,6 @@
+fold,test_cells,test_positive_cells,train_cells,train_positive_cells,min_train_test_km
+0,5026,4,16807,17,11.2
+1,5032,10,16855,16,11.2
+2,5032,7,16774,12,11.2
+3,5028,3,16769,22,11.2
+4,5026,3,17076,23,11.2
