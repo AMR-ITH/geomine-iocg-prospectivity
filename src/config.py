@@ -14,7 +14,10 @@ INPUT_GDB = RAW /"TISA_IOCG_Prospectivity"/ "IOCG_Input_Data.gdb"
 PROSPECTIVITY_GDB = RAW /"TISA_IOCG_Prospectivity"/"IOCG_Prospectivity.gdb"
 BOUNDARY_SHP = RAW / "TISA_IOCG_Prospectivity" / "IOCG_Prospectivity" / "TISA_Investigation_Area" / "TISA_Investigation_Area.shp"
 
-
+# Study area (option B): the brief's extent clipped to the data rectangle,
+# keeping GA's northern edge (15°S west of 137°E, 16°S east of it) to exclude the open Gulf.
+STUDY_AREA_LONLAT = [(132.795, -15.0), (137.0, -15.0), (137.0, -16.0),
+                     (141.515, -16.0), (141.515, -21.69), (132.795, -21.69)]
 
 
 # GA criteria table: layer code -> (mineral-system component, GA weight = Importance x Applicability x Confidence)
@@ -35,11 +38,8 @@ LAYERS = {
 
 # Model features: each is a GA-weighted average of one or more layers (a "family")
 FEATURES = {
-    "src_evaporite": ["S1b"],
     "src_granite": ["S2"],
     "src_mafic": ["S3a", "S3b"],
-    "src_fe_sediment": ["S4"],
-    "src_naca_alteration": ["S5"],
     "src_mantle_conductor": ["S6"],
     "eng_felsic_heat": ["D1a", "D1b", "D1c"],
     "eng_mafic_heat": ["D2a", "D2b", "D2c", "D2d"],
@@ -51,10 +51,13 @@ FEATURES = {
     "trap_magnetite": ["T1b1", "T1b2", "T1b3", "T1b4"],
     "trap_hematite": ["T1c1", "T1c2", "T1c3", "T1c4"],
     "trap_redox_gradient": ["T2"],
-    "trap_potassic": ["T3"],
 }
 
 # Layers GA judged to have consistent coverage (its "Coverage" model): cover-robust
 COVERAGE_LAYERS = {"S6", "D3", "P2a", "P2b", "P3", "P4", "T1b1", "T1b2", "T1b3", "T1b4",
                    "T1c1", "T1c2", "T1c3", "T1c4", "T2"}
 GRADED_LAYERS = {"S6", "D3", "P3", "P4"}      # not yes/no: graded or continuous values
+
+# lables
+APPENDIX_A = RAW / "149917_01_1.xlsx"     # Appendix A, sheet "Australia"
+APPENDIX_C = RAW / "149917_03_0.xlsx"     # Appendix C, deposit classification

@@ -14,10 +14,10 @@ import rasterio
 from rasterio.errors import NotGeoreferencedWarning
 from rasterio.transform import Affine, from_origin
 from rasterio.warp import Resampling, reproject
-
+from grid import grid_origin, load_study_area
 from config import (BOUNDARY_SHP, CELL_SIZE, COVERAGE_LAYERS, CRS_METRIC, FEATURES,
                     GRADED_LAYERS, INPUT_GDB, LAYERS, OUT, SRC_CRS)
-from grid import grid_origin, load_boundary
+from grid import grid_origin, load_study_area
 
 warnings.filterwarnings("ignore", category=NotGeoreferencedWarning)
 
@@ -40,7 +40,7 @@ def grid_spec() -> tuple[Affine, tuple[int, int]]:
     Returns:
         (transform of the 5 km grid in CRS_METRIC, (number of rows, number of columns)).
     """
-    xmin, ymax, ncols, nrows = grid_origin(load_boundary(BOUNDARY_SHP), CELL_SIZE)
+    xmin, ymax, ncols, nrows = grid_origin(load_study_area(), CELL_SIZE)
     return from_origin(xmin, ymax, CELL_SIZE, CELL_SIZE), (nrows, ncols)
 
 
@@ -140,6 +140,22 @@ def quality_check(features: pd.DataFrame) -> pd.DataFrame:
     return qc
 
 
+def coverage_by_zone(features: pd.DataFrame, cells: gpd.GeoDataFrame) -> pd.DataFrame:
+    """Share of cells with a non-zero value, inside vs outside GA's investigation boundary.
+
+    A feature that is ~0 outside but common inside would mean GA's layer has no data there.
+
+    Args:
+        features: output of combine_features.
+        cells: the grid, with the in_ga_boundary flag.
+    Returns:
+        One row per feature: share non-zero outside and inside GA's boundary.
+    """
+    zone = cells[["cell_id", "in_ga_boundary"]].merge(features, on="cell_id")
+    cover = zone.drop(columns="cell_id").groupby("in_ga_boundary").agg(lambda s: (s > 0).mean()).T
+    cover.columns = ["outside_GA_boundary", "inside_GA_boundary"]
+    return cover.round(3)
+
 def main() -> None:
     """Build raw layers and features for every grid cell, then save them with QC and dictionary."""
     cells = gpd.read_file(OUT / "grid.gpkg")
@@ -156,6 +172,11 @@ def main() -> None:
     qc.to_csv(OUT / "features_qc.csv")
     print(qc.to_string())
     print(f"\nSaved {features.shape[1] - 1} features for {len(features):,} cells.")
+
+    cover = coverage_by_zone(features, cells)
+    cover.to_csv(OUT / "coverage_by_zone.csv")
+    print("\nShare of cells non-zero, outside vs inside GA boundary:")
+    print(cover.to_string())
 
 
 if __name__ == "__main__":

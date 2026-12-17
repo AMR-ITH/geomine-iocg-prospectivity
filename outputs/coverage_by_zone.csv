@@ -1,0 +1,14 @@
+,outside_GA_boundary,inside_GA_boundary
+src_granite,0.063,0.114
+src_mafic,0.153,0.16
+src_mantle_conductor,0.835,0.554
+eng_felsic_heat,0.133,0.171
+eng_mafic_heat,0.298,0.333
+eng_deep_underplate,0.994,0.997
+path_faults,0.265,0.429
+path_crustal_boundary,0.327,0.266
+path_litho_boundary,1.0,0.995
+path_crustal_conductor,0.768,0.627
+trap_magnetite,0.115,0.114
+trap_hematite,0.047,0.112
+trap_redox_gradient,0.05,0.042

@@ -1,0 +1,32 @@
+Deposit,Principal deposit type,Deposit type 1,iocg_basis,District,Longitude,Latitude,x,y,cell_id,snap_distance_m,in_ga_boundary
+"Roseby (including Belford, Blackard, Caroline, Charlie Brown, Great Southern, Ivy Ann, Lady Clayre, Legend, Little Eva, Longamundi, Scanlan and Turkey Creek)",Ernest Henry-type copper-gold,Ernest Henry-type copper-gold,principal type,Roseby,140.14,-20.22,845795.560394523,-2195525.5652413284,19845,0.0,False
+SWAN,Ernest Henry-type copper-gold,Ernest Henry-type copper-gold,principal type,Selwyn-Mt Dore Corridor,140.49,-21.55,872270.2798901162,-2345744.2011486134,25019,0.0,False
+Ernest Henry,Ernest Henry-type copper-gold,Ernest Henry-type copper-gold,principal type,Cloncurry,140.701647,-20.441314,902390.4384479115,-2223945.1674724156,20766,0.0,False
+Rocklands,Ernest Henry-type copper-gold,Ernest Henry-type copper-gold,principal type,Cloncurry,140.363019,-20.67809,865600.2119507657,-2247906.7046292736,21664,0.0,False
+E1,Ernest Henry-type copper-gold,Ernest Henry-type copper-gold,principal type,Cloncurry,140.7861111111111,-20.441944444444445,911131.0846677531,-2224614.6755309836,20768,0.0,False
+Mount Elliott (including Corbould and Corbould West),Ernest Henry-type copper-gold,Ernest Henry-type copper-gold,principal type,Selwyn-Mt Dore Corridor,140.5017,-21.54,873544.752954976,-2344711.1031298903,24949,0.0,False
+Kalman,Ernest Henry-type copper-gold,Ernest Henry-type copper-gold,principal type,Cloncurry,139.967,-21.0459,822111.6502373464,-2286184.8616487295,23103,0.0,False
+Lady Ella,Supergene/oxide copper,Ernest Henry-type copper-gold,type 1 (principal = supergene),Selwyn-Mt Dore Corridor,140.478913,-21.578235,870923.9768707863,-2348811.353556248,25019,0.0,False
+Eloise,Ernest Henry-type copper-gold,Ernest Henry-type copper-gold,principal type,Eloise,140.97989444,-20.95485278,927181.966316863,-2282995.4047895228,22943,0.0,False
+Monakoff,Ernest Henry-type copper-gold,Ernest Henry-type copper-gold,principal type,Cloncurry,140.6885,-20.625,899639.3739924157,-2244256.1949177533,21489,0.0,False
+Great Australia,Ernest Henry-type copper-gold,Ernest Henry-type copper-gold,principal type,Cloncurry,140.5105,-20.7206,880527.4356974156,-2253638.770020693,21848,0.0,False
+Argo,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.218782,-19.668548,231754.36007692435,-2109262.607699228,16454,0.0,True
+Chariot/Malbec West,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.0969,-19.654,219051.35465928164,-2107431.068818476,16451,0.0,True
+Eldorado,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.233,-19.6971,233183.83623636412,-2112461.154858456,16636,0.0,True
+Explorer 142,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Rover,133.3875,-19.9642,144573.47461801962,-2140902.4624171276,17710,0.0,False
+Gecko,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.0661,-19.4354,216226.88951740818,-2083095.0415442302,15540,0.0,True
+Goanna,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.077444,-19.430122,217423.5195836101,-2082528.1274532431,15540,0.0,True
+Golden Forty,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.3192373195,-19.6810755523,242220.63446076956,-2110840.971337586,16638,0.0,True
+Ivanhoe,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.0588398757,-19.553478431,215255.76982296558,-2096198.2639612928,16087,0.0,True
+Juno,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.2407,-19.7033,233975.75118095838,-2113164.197770843,16636,0.0,True
+Mauretania,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.34047,-19.595555,244612.01664185448,-2101379.5363545716,16274,0.0,True
+Nobles Nob,Supergene/oxide gold,Tennant Creek-type copper-gold,type 1 (principal = supergene),Tennant Creek,134.28891,-19.712916,238990.1994385615,-2114322.0139992014,16637,0.0,True
+Northern Star,Supergene/oxide gold,Tennant Creek-type copper-gold,type 1 (principal = supergene),Tennant Creek,134.1466352403,-19.315578042,224878.08176309723,-2069928.6384952436,14992,0.0,True
+Orlando,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.0281,-19.4387,212244.5329560192,-2083397.8166573765,15539,0.0,True
+Peko,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.2835096222,-19.6751078013,238501.49599176497,-2110110.635060201,16637,0.0,True
+Rover 1,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Rover,133.6567,-20.0021,172567.2337994065,-2145451.1331854207,17898,0.0,True
+"Starra (including Starra 222, Starra 244, Starra 251, Starra 257 and Starra 276)",Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Selwyn-Mt Dore Corridor,140.482138,-21.681813,870488.0789196745,-2360363.782457708,25103,363.78245770791546,False
+TC8,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.1500105533,-19.6271087514,224649.2862806955,-2104535.404094645,16270,0.0,True
+Warrego,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,133.8237123116,-19.4448111127,190846.81643703443,-2083754.0950856945,15535,0.0,True
+West Peko,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,134.266628,-19.673625,236741.40171683754,-2109914.472336531,16455,0.0,True
+White Devil,Tennant Creek-type copper-gold,Tennant Creek-type copper-gold,principal type,Tennant Creek,133.931782,-19.476548,202101.89006218192,-2087445.2553515162,15720,0.0,True
