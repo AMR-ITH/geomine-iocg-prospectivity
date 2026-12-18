@@ -4,6 +4,8 @@ For each outer fold, Optuna tunes on an inner spatial CV built only from the out
 the outer test cells only score the chosen settings. A non-nested run (tuned on the outer folds)
 is reported as a contrast to measure selection optimism.
 
+Finally trains the tuned model on all cells: full-dataset vs out-of-fold check, SHAP, top 10 targets, map.
+
 Run:  uv run python src/tune.py   (after model.py; ~5-10 min)
 """
 from __future__ import annotations
@@ -136,6 +138,64 @@ def main() -> None:
     chosen.to_csv(m.OUT / "optuna_chosen_per_fold.csv", index=False)
     hard.to_csv(m.OUT / "optuna_hard_tests.csv", index=False)
     print("Saved optuna_results.csv, optuna_chosen_per_fold.csv, optuna_hard_tests.csv")
+
+    final_tuned_model(table, label, folds, draws, params_outer, fset_outer, nested,
+                      results.loc[3, "roc_auc"], study_outer.best_params)
+
+
+def final_tuned_model(table: pd.DataFrame, label: np.ndarray, folds: list, draws: list,
+                      params: dict, fset: str, nested: np.ndarray, non_nested_auc: float,
+                      best: dict) -> None:
+    """Final tuned LightGBM on all cells: overfitting check, SHAP, top 10 targets and map.
+
+    Args:
+        table: cell table from model.load_table().
+        label: 0/1 labels.
+        folds: headline spatial folds.
+        draws: block-bootstrap draws.
+        params: LightGBM settings chosen by non-nested Optuna on all cells.
+        fset: chosen feature-set name.
+        nested: nested out-of-fold scores (honest).
+        non_nested_auc: out-of-fold AUC of exactly these settings (optimistic).
+        best: Optuna's best_params, saved for the record.
+    """
+    features = FEATURE_SETS[fset]
+    X = table[features]
+    booster = lgb.LGBMClassifier(**params).fit(X.to_numpy(), label).booster_
+    table["tuned_score"] = m.raw_score(booster, X.to_numpy())
+    table["tuned_pct"] = table["tuned_score"].rank(pct=True)
+
+    # Overfitting check: full dataset (seen cells) vs spatial CV out-of-fold (unseen areas)
+    X_fixed = table[m.FEATURE_NAMES].to_numpy()
+    fixed_full = m.raw_score(m.fit_lgbm(X_fixed, label), X_fixed)
+    fit_check = pd.DataFrame([
+        m.evaluate("Fixed LightGBM, full dataset (seen)", fixed_full, label, draws),
+        m.evaluate("Fixed LightGBM, spatial CV OOF (unseen)",
+                   oof_scores(table, folds, m.LGB_PARAMS, m.FEATURE_NAMES), label, draws),
+        m.evaluate("Tuned LightGBM, full dataset (seen)", table["tuned_score"].to_numpy(), label, draws),
+        m.evaluate("Tuned LightGBM, spatial CV OOF, nested (unseen, honest)", nested, label, draws),
+    ]).drop(columns="pr_auc_random").round(3)
+    fit_check["note"] = ["", "", "", f"same settings, non-nested OOF AUC {non_nested_auc:.3f} (optimistic)"]
+    print(fit_check[["model", "roc_auc", "pr_auc", "capture_10pct"]].to_string(index=False))
+    print(f"AUC gap seen - unseen: fixed {fit_check.roc_auc[0] - fit_check.roc_auc[1]:+.3f}, "
+          f"tuned {fit_check.roc_auc[2] - fit_check.roc_auc[3]:+.3f}")
+
+    # SHAP (with sum-to-score test), targets, map
+    contrib = m.shap_explain(booster, X)
+    deposits = pd.read_csv(m.OUT / "deposits_used.csv")
+    targets = m.pick_targets(table, deposits, "tuned_score")
+    targets_tuned = m.target_table(targets, contrib, "tuned_pct", baseline=False)
+    print(targets_tuned.to_string(index=False))
+    m.plot_map(table, deposits, targets, "tuned_pct",
+               "IOCG prospectivity (tuned LightGBM) with targets", m.OUT / "targets_map_tuned.png")
+
+    fit_check.to_csv(m.OUT / "fit_check_fixed_vs_tuned.csv", index=False)
+    targets_tuned.to_csv(m.OUT / "targets_tuned.csv", index=False)
+    contrib.abs().mean().sort_values(ascending=False).rename("mean_abs_shap").to_csv(
+        m.OUT / "feature_importance_tuned.csv")
+    pd.Series(best).to_csv(m.OUT / "tuned_final_settings.csv", header=["value"])
+    print("Saved fit_check_fixed_vs_tuned.csv, targets_tuned.csv, targets_map_tuned.png, "
+          "feature_importance_tuned.csv, tuned_final_settings.csv")
 
 
 if __name__ == "__main__":

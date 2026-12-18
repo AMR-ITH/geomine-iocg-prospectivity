@@ -34,7 +34,7 @@ BUFFER = 10_000                   # drop training cells within 10 km of any test
 N_FOLDS = 5
 AREA_SHARES = (0.05, 0.10, 0.20)
 N_BOOT = 2000
-N_TARGETS = 10
+N_TARGETS = 20
 MIN_FROM_DEPOSIT = 10_000         # brief: targets >= 10 km from any known deposit
 MIN_BETWEEN_TARGETS = 25_000      # targets spread apart, not neighbouring cells
 EPS = 0.01                        # same epsilon as the committed baseline formula

@@ -1,0 +1,5 @@
+model,roc_auc,pr_auc,capture_5pct,capture_10pct,capture_20pct,capture_10pct_ci_low,capture_10pct_ci_high,note
+"Fixed LightGBM, full dataset (seen)",0.996,0.14,1.0,1.0,1.0,1.0,1.0,
+"Fixed LightGBM, spatial CV OOF (unseen)",0.627,0.016,0.407,0.407,0.444,0.125,0.645,
+"Tuned LightGBM, full dataset (seen)",0.997,0.218,1.0,1.0,1.0,1.0,1.0,
+"Tuned LightGBM, spatial CV OOF, nested (unseen, honest)",0.893,0.02,0.444,0.815,0.852,0.562,0.944,"same settings, non-nested OOF AUC 0.915 (optimistic)"

@@ -1,0 +1,14 @@
+,mean_abs_shap
+eng_deep_underplate,1.7266997712612404
+src_mantle_conductor,0.805073331112143
+path_crustal_boundary,0.7788628666606187
+path_litho_boundary,0.531640725635874
+trap_hematite,0.4731212760557303
+path_crustal_conductor,0.4724371415023842
+src_mafic,0.2981779845422003
+trap_magnetite,0.2272279970336473
+eng_mafic_heat,0.21520358531470118
+path_faults,0.1773240063287675
+src_granite,0.13392041558738688
+eng_felsic_heat,0.09889032326776559
+trap_redox_gradient,0.06501301828427733

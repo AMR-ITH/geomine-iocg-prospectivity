@@ -1,0 +1,10 @@
+,value
+feature_set,all_13
+n_estimators,500
+learning_rate,0.015801339113027616
+num_leaves,6
+min_child_samples,40
+subsample,0.5296740409519797
+colsample_bytree,0.48810636050909184
+reg_lambda,3.4405841814585725
+monotone,False
