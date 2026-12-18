@@ -191,6 +191,7 @@ def final_tuned_model(table: pd.DataFrame, label: np.ndarray, folds: list, draws
 
     fit_check.to_csv(m.OUT / "fit_check_fixed_vs_tuned.csv", index=False)
     targets_tuned.to_csv(m.OUT / "targets_tuned.csv", index=False)
+
     contrib.abs().mean().sort_values(ascending=False).rename("mean_abs_shap").to_csv(
         m.OUT / "feature_importance_tuned.csv")
     pd.Series(best).to_csv(m.OUT / "tuned_final_settings.csv", header=["value"])
